@@ -22,7 +22,7 @@ const labels = {
     error: "We couldn't load Bible content. Please refresh and try again.",
     sample: "Genesis 1 assessment sample",
     assessmentPending: "A reviewed assessment has not been published for this chapter yet.",
-    textSource: "English reading text: World English Bible (WEB Classic), a public-domain reference translation. It is not presented as an official EOTC translation.",
+    textSource: "",
     readFirst: "Read the chapter and mark it as read before taking the sample test.",
     answered: "answered", passMark: "Pass mark: 70%",
     languageNote: "Bible reading text is currently available in English only.",
