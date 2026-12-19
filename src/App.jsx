@@ -15,7 +15,7 @@ const labels = {
     fail: "Keep learning and try again", review: "Review answers",
     correct: "Correct", incorrect: "Incorrect",
     passRule: "You need at least 7 correct answers out of 10 to pass.",
-    reading: "Read the chapter", quiz: "Chapter knowledge test",
+    reading: "Read", quiz: "Knowledge Check",
     loading: "Loading Bible content…", noBooks: "No published Bible books are available yet.",
     noChapters: "No published chapters are available for this book yet.",
     noVerses: "No published English verse text is available for this chapter yet.",
